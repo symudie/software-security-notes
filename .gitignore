@@ -1,5 +1,4 @@
 .DS_Store
-/copy_field
 /build/
 *.o
 *.dSYM/
